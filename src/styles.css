@@ -6,7 +6,7 @@
   html {
     background: #fffdfb;
     color: #241d1c;
-    font-family: "Amiri", "Noto Naskh Arabic", "Traditional Arabic", "FreeSerif", serif;
+    font-family: "Cairo", system-ui, "Segoe UI", Tahoma, sans-serif;
   }
 
   html {
@@ -25,7 +25,7 @@
 
   button {
     cursor: pointer;
-    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    font-family: "Cairo", system-ui, "Segoe UI", Tahoma, sans-serif;
   }
 
   ::selection {
@@ -38,13 +38,13 @@
 .collection-heading h2,
 .product-card h3,
 .product-detail-title {
-  font-family: "Amiri", "Noto Naskh Arabic", "Traditional Arabic", "FreeSerif", serif;
-  font-weight: 400;
+  font-family: "Cairo", system-ui, "Segoe UI", Tahoma, sans-serif;
+  font-weight: 700;
 }
 
 .product-card button,
 .product-card p:last-of-type {
-  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  font-family: "Cairo", system-ui, "Segoe UI", Tahoma, sans-serif;
 }
 
 .store-shell {
