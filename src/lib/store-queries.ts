@@ -47,7 +47,7 @@ export const homeQuery = queryOptions<HomeData>({
     await delay(300);
     return {
       categories: CATEGORIES,
-      latest: PRODUCTS.slice(0, 4),
+      latest: PRODUCTS,
       bestSellers: PRODUCTS.slice(2, 6),
     };
   },

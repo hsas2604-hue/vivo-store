@@ -13,7 +13,10 @@ function CartPage() {
 
   return (
     <StoreLayout>
-      <h1 className="mb-6 text-2xl font-black text-primary">سلة الشراء</h1>
+      <div className="collection-heading mb-6">
+        <p className="text-sm text-muted-foreground">{items.length} منتجات</p>
+        <h1 className="text-2xl font-semibold text-primary">سلة الشراء</h1>
+      </div>
 
       {items.length === 0 ? (
         <div className="py-20 text-center">
@@ -31,9 +34,9 @@ function CartPage() {
             {items.map(({ product, quantity }) => (
               <div
                 key={product.id}
-                className="flex items-center gap-4 rounded-2xl bg-secondary p-3"
+                className="flex items-center gap-4 rounded-2xl border border-[#eed9d2] bg-white p-3 sm:p-4"
               >
-                <div className="size-20 shrink-0 overflow-hidden rounded-xl bg-muted">
+                <div className="size-20 shrink-0 overflow-hidden rounded-xl border border-[#f0e2dd] bg-[#f7f5f3]">
                   {product.image_url ? (
                     <img
                       src={product.image_url}
@@ -44,8 +47,8 @@ function CartPage() {
                 </div>
                 <div className="min-w-0 flex-1">
                   <h3 className="truncate font-bold text-primary">{product.name}</h3>
-                  <p className="text-sm text-gold">
-                    {product.price.toLocaleString("ar-IQ")} د.ع
+                  <p className="text-sm text-[#c37e6e]">
+                    IQD {product.price.toLocaleString("en-US")}
                   </p>
                 </div>
                 <div className="flex items-center gap-2">
@@ -73,7 +76,7 @@ function CartPage() {
             ))}
           </div>
 
-          <div className="mt-6 rounded-2xl bg-secondary p-4">
+          <div className="mt-6 rounded-2xl border border-[#eed9d2] bg-white p-4">
             <div className="flex items-center justify-between text-lg font-black text-primary">
               <span>المجموع</span>
               <span>{total.toLocaleString("ar-IQ")} د.ع</span>
@@ -82,7 +85,7 @@ function CartPage() {
 
           <Link
             to="/checkout"
-            className="mt-4 inline-flex h-14 w-full items-center justify-center rounded-full bg-primary text-base font-bold text-primary-foreground shadow-soft transition-transform hover:scale-[1.02]"
+            className="mt-4 inline-flex h-14 w-full items-center justify-center rounded-xl bg-primary text-base font-bold text-primary-foreground shadow-soft transition-colors hover:bg-[#3b302d]"
           >
             إتمام الطلب
           </Link>

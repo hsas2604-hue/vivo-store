@@ -49,15 +49,18 @@ function CheckoutPage() {
 
   return (
     <StoreLayout>
-      <h1 className="mb-6 text-2xl font-black text-primary">إتمام الطلب</h1>
+      <div className="collection-heading mb-6">
+        <p className="text-sm text-muted-foreground">باقي خطوة واحدة</p>
+        <h1 className="text-2xl font-semibold text-primary">إتمام الطلب</h1>
+      </div>
 
-      <form onSubmit={handleSubmit} className="space-y-4">
+      <form onSubmit={handleSubmit} className="mx-auto max-w-2xl space-y-4 rounded-3xl border border-[#eed9d2] bg-white p-4 sm:p-7">
         <Field label="الاسم الكامل" value={form.name} onChange={(v) => setForm({ ...form, name: v })} required />
         <Field label="رقم الهاتف" value={form.phone} onChange={(v) => setForm({ ...form, phone: v })} required type="tel" />
         <Field label="المحافظة / المدينة" value={form.city} onChange={(v) => setForm({ ...form, city: v })} required />
         <Field label="العنوان بالتفصيل" value={form.address} onChange={(v) => setForm({ ...form, address: v })} required />
 
-        <div className="rounded-2xl bg-secondary p-4">
+        <div className="rounded-2xl border border-[#eed9d2] bg-[#fffaf8] p-4">
           <div className="flex items-center justify-between text-lg font-black text-primary">
             <span>المجموع</span>
             <span>{total.toLocaleString("ar-IQ")} د.ع</span>
@@ -66,7 +69,7 @@ function CheckoutPage() {
 
         <button
           type="submit"
-          className="inline-flex h-14 w-full items-center justify-center rounded-full bg-primary text-base font-bold text-primary-foreground shadow-soft transition-transform hover:scale-[1.02]"
+          className="inline-flex h-14 w-full items-center justify-center rounded-xl bg-primary text-base font-bold text-primary-foreground shadow-soft transition-colors hover:bg-[#3b302d]"
         >
           تأكيد الطلب التجريبي
         </button>
@@ -96,7 +99,7 @@ function Field({
         value={value}
         onChange={(e) => onChange(e.target.value)}
         required={required}
-        className="h-12 w-full rounded-xl border border-muted bg-white px-4 text-primary outline-none focus:border-primary"
+        className="h-12 w-full rounded-xl border border-[#eadbd6] bg-white px-4 text-primary outline-none transition-colors focus:border-[#c98d7e]"
       />
     </label>
   );

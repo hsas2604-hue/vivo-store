@@ -5,13 +5,13 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: { DEFAULT: "#1a1a2e", foreground: "#ffffff" },
-        secondary: { DEFAULT: "#f5f5f7", foreground: "#3a3a4a" },
-        muted: { DEFAULT: "#ececf0", foreground: "#8a8a9a" },
-        gold: "#d4af37",
+        primary: { DEFAULT: "#241d1c", foreground: "#ffffff" },
+        secondary: { DEFAULT: "#f7efec", foreground: "#916f67" },
+        muted: { DEFAULT: "#f3eeeb", foreground: "#aa8c83" },
+        gold: "#cda754",
       },
       boxShadow: {
-        soft: "0 8px 30px rgba(26,26,46,0.12)",
+        soft: "0 12px 35px rgba(67, 43, 36, 0.08)",
       },
     },
   },
