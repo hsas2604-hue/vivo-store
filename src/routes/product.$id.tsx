@@ -48,7 +48,7 @@ function ProductPage() {
 
         <div className="flex flex-col rounded-3xl border border-[#eed9d2] bg-white p-5 sm:p-8">
           <p className="text-sm text-muted-foreground">من اختيارات Vivo</p>
-          <h1 className="mt-2 text-2xl font-semibold text-primary md:text-3xl">{product.name}</h1>
+          <h1 className="product-detail-title mt-2 text-2xl text-primary md:text-3xl">{product.name}</h1>
           <p className="mt-4 text-lg font-medium tracking-wide text-[#c37e6e]">
             IQD {product.price.toLocaleString("en-US")}
           </p>
